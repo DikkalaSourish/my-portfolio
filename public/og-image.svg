@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Sourish D. — AI Engineer and GenAI Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1113" />
+      <stop offset="0.6" stop-color="#101719" />
+      <stop offset="1" stop-color="#17211f" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.7">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.35" />
+      <stop offset="0.55" stop-color="#10b981" stop-opacity="0.08" />
+      <stop offset="1" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" fill="none" stroke="#ffffff" stroke-opacity="0.04" />
+    </pattern>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a7f3d0" />
+      <stop offset="1" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+
+  <g transform="translate(96 150)">
+    <rect width="64" height="64" rx="16" fill="#101719" stroke="#10b981" stroke-opacity="0.5" stroke-width="2" />
+    <text x="32" y="44" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="24" fill="url(#mark)" font-weight="700">S</text>
+  </g>
+
+  <text x="96" y="290" font-family="'Plus Jakarta Sans', Inter, Arial, sans-serif" font-size="76" font-weight="800" fill="#f8fafc" letter-spacing="-2">Sourish D.</text>
+  <text x="96" y="348" font-family="'Inter', Arial, sans-serif" font-size="30" font-weight="500" fill="#34d399">AI Engineer · GenAI Developer · Full-Stack Developer</text>
+  <text x="96" y="408" font-family="'Inter', Arial, sans-serif" font-size="22" fill="#94a3b8">Building Intelligent Applications.</text>
+  <text x="96" y="442" font-family="'Inter', Arial, sans-serif" font-size="22" fill="#94a3b8">Turning Ideas into Impact.</text>
+
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="15" fill="#a7f3d0">
+    <rect x="96" y="502" width="118" height="34" rx="17" fill="#10b981" fill-opacity="0.1" stroke="#10b981" stroke-opacity="0.35" />
+    <text x="155" y="524" text-anchor="middle">GenAI</text>
+    <rect x="224" y="502" width="118" height="34" rx="17" fill="#10b981" fill-opacity="0.1" stroke="#10b981" stroke-opacity="0.35" />
+    <text x="283" y="524" text-anchor="middle">AI / ML</text>
+    <rect x="352" y="502" width="118" height="34" rx="17" fill="#10b981" fill-opacity="0.1" stroke="#10b981" stroke-opacity="0.35" />
+    <text x="411" y="524" text-anchor="middle">React</text>
+    <rect x="480" y="502" width="98" height="34" rx="17" fill="#10b981" fill-opacity="0.1" stroke="#10b981" stroke-opacity="0.35" />
+    <text x="529" y="524" text-anchor="middle">AWS</text>
+  </g>
+
+  <g fill="none" stroke="#10b981" stroke-opacity="0.22">
+    <circle cx="1010" cy="330" r="150" />
+    <circle cx="1010" cy="330" r="205" stroke-dasharray="3 10" />
+  </g>
+  <text x="1010" y="385" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="120" fill="url(#mark)" opacity="0.9" font-weight="700">&lt;/&gt;</text>
+</svg>
